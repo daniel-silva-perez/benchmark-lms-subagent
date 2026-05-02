@@ -1,26 +1,33 @@
 # ASCII Fluid Simulation
 
-GPU-accelerated ASCII fluid simulation built with Next.js 14, TypeScript, Tailwind CSS, and raw WebGL.
+Interactive browser demo that renders a GPU-accelerated fluid simulation as procedural ASCII art. Built with Next.js, TypeScript, Tailwind CSS, and raw WebGL.
 
-## Features
-- Real-time Navier-Stokes-ish fluid dynamics on GPU
-- Procedural ASCII rendering mapped to fluid density
-- Mouse / touch interaction to inject velocity and dye
-- Interactive controls: viscosity, diffusion, dye color, pause, reset
-- Responsive design with mobile touch support
+**Live demo:** https://benchmark-lms-subagent.vercel.app
+
+## What It Shows
+
+- Real-time fluid-style motion on the GPU
+- ASCII density rendering mapped from simulation state
+- Mouse and touch interaction for velocity/dye input
+- Controls for viscosity, diffusion, color, pause, and reset
+- Responsive browser UI without a heavy graphics framework
+
+## Why It Matters
+
+This is a compact proof of product-quality frontend execution: low-level rendering, interactive controls, responsive behavior, and deployable polish in one browser surface.
+
+## Tech Stack
+
+- Next.js 14 App Router
+- TypeScript
+- Tailwind CSS
+- Raw WebGL
 
 ## Local Development
+
 ```bash
 npm install
 npm run dev
 ```
-Open [http://localhost:3000](http://localhost:3000)
 
-## Deploy
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/daniel-silva-perez/benchmark-lms-subagent)
-
-## Tech Stack
-- Next.js 14 App Router
-- TypeScript
-- Tailwind CSS
-- Raw WebGL (no Three.js)
+Open `http://localhost:3000`.
